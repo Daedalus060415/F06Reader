@@ -373,6 +373,7 @@ F06Reader\
   run_f06_reader.bat      正常启动
   run_f06_reader_debug.bat 调试启动
   brand.ico               窗口/快捷方式图标
+  samples\                示例 F06
   requirements.txt        Matplotlib 可选依赖
 ```
 

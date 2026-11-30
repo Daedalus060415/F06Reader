@@ -1,0 +1,3 @@
+# Only needed for the V-g/V-f charts, mode-shape curves and 3D mode shapes.
+# The reader itself only uses the Python standard library (tkinter).
+matplotlib>=3.3
